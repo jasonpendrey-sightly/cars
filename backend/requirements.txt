@@ -1,0 +1,6 @@
+agno
+ollama
+ddgs
+fastapi
+uvicorn[standard]
+httpx
